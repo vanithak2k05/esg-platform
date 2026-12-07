@@ -1,0 +1,251 @@
+{
+ "dataset": "SYNTHETIC Veridian Textiles corpus (5 docs: digital PDF, multi-sheet XLSX w/ merged+hidden+formula, DOCX, scanned PDF, press release) - see README",
+ "generated_utc": "2026-12-07T09:17:16+00:00",
+ "extraction": {
+  "tp": 55,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "per_document": {
+   "Veridian_Sustainability_Report_FY2023-24.pdf": {
+    "tp": 24,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "Veridian_Energy_Water_Workbook_FY2023-24.xlsx": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "Veridian_HR_Governance_FY2023-24.docx": {
+    "tp": 12,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "Veridian_Pune_Fuel_Record_SCANNED.pdf": {
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "Veridian_Press_Release_Apr2024.txt": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  "labelled_metrics": 55
+ },
+ "autofill": {
+  "accuracy": 0.9956,
+  "questions": 225,
+  "dev_questionnaires_A_B": {
+   "questions": 90,
+   "accuracy": 1.0,
+   "by_category": {
+    "numeric": {
+     "n": 52,
+     "correct": 52,
+     "accuracy": 1.0
+    },
+    "seeded_conflict": {
+     "n": 4,
+     "correct": 4,
+     "accuracy": 1.0
+    },
+    "calculated": {
+     "n": 10,
+     "correct": 10,
+     "accuracy": 1.0
+    },
+    "missing_evidence": {
+     "n": 14,
+     "correct": 14,
+     "accuracy": 1.0
+    },
+    "policy_yes_no": {
+     "n": 10,
+     "correct": 10,
+     "accuracy": 1.0
+    }
+   }
+  },
+  "holdout_questionnaire_C": {
+   "questions": 45,
+   "accuracy": 1.0,
+   "by_category": {
+    "numeric": {
+     "n": 26,
+     "correct": 26,
+     "accuracy": 1.0
+    },
+    "seeded_conflict": {
+     "n": 2,
+     "correct": 2,
+     "accuracy": 1.0
+    },
+    "calculated": {
+     "n": 5,
+     "correct": 5,
+     "accuracy": 1.0
+    },
+    "missing_evidence": {
+     "n": 7,
+     "correct": 7,
+     "accuracy": 1.0
+    },
+    "policy_yes_no": {
+     "n": 5,
+     "correct": 5,
+     "accuracy": 1.0
+    }
+   }
+  },
+  "holdout2_questionnaire_D": {
+   "questions": 45,
+   "accuracy": 1.0,
+   "by_category": {
+    "numeric": {
+     "n": 26,
+     "correct": 26,
+     "accuracy": 1.0
+    },
+    "seeded_conflict": {
+     "n": 2,
+     "correct": 2,
+     "accuracy": 1.0
+    },
+    "calculated": {
+     "n": 5,
+     "correct": 5,
+     "accuracy": 1.0
+    },
+    "missing_evidence": {
+     "n": 7,
+     "correct": 7,
+     "accuracy": 1.0
+    },
+    "policy_yes_no": {
+     "n": 5,
+     "correct": 5,
+     "accuracy": 1.0
+    }
+   }
+  },
+  "errors_D": [],
+  "holdout3_questionnaire_E": {
+   "questions": 45,
+   "accuracy": 0.9778,
+   "by_category": {
+    "numeric": {
+     "n": 26,
+     "correct": 25,
+     "accuracy": 0.9615
+    },
+    "seeded_conflict": {
+     "n": 2,
+     "correct": 2,
+     "accuracy": 1.0
+    },
+    "calculated": {
+     "n": 5,
+     "correct": 5,
+     "accuracy": 1.0
+    },
+    "missing_evidence": {
+     "n": 7,
+     "correct": 7,
+     "accuracy": 1.0
+    },
+    "policy_yes_no": {
+     "n": 5,
+     "correct": 5,
+     "accuracy": 1.0
+    }
+   }
+  },
+  "errors_E": [
+   {
+    "qid": "ltifr",
+    "question": "Rate of accidents causing absence from work (per million hours)",
+    "expected": [
+     "value",
+     "ltifr",
+     0.42,
+     "FY2023-24",
+     null,
+     "Veridian_Sustainability_Report_FY2023-24.pdf"
+    ],
+    "status": "insufficient",
+    "answer": "Insufficient information in the uploaded evidence to answer this question. This is treated as a missing disclosure, not "
+   }
+  ],
+  "errors_C": [],
+  "errors": [
+   {
+    "qid": "ltifr",
+    "question": "Rate of accidents causing absence from work (per million hours)",
+    "expected": [
+     "value",
+     "ltifr",
+     0.42,
+     "FY2023-24",
+     null,
+     "Veridian_Sustainability_Report_FY2023-24.pdf"
+    ],
+    "status": "insufficient",
+    "answer": "Insufficient information in the uploaded evidence to answer this question. This is treated as a missing disclosure, not "
+   }
+  ]
+ },
+ "evidence": {
+  "coverage": 0.9721,
+  "answered_with_evidence": [
+   174,
+   179
+  ],
+  "retrieval_accuracy": 1.0,
+  "retrieval_checked": [
+   179,
+   179
+  ]
+ },
+ "validation": {
+  "pass_rate": 0.9556,
+  "passed": 215,
+  "total": 225
+ },
+ "ocr": {
+  "Veridian_Pune_Fuel_Record_SCANNED.pdf": {
+   "char_similarity": 1.0,
+   "word_recall": 1.0,
+   "tesseract_mean_confidence": 0.9487
+  }
+ },
+ "pipeline_seconds": 3.7,
+ "stress_test": {
+  "questions": 1000,
+  "status": "completed",
+  "total_seconds": 10.81,
+  "esg_mapping_seconds": 6.35,
+  "questions_per_second": 92.5,
+  "autofill_accuracy": 1.0,
+  "correct": 1000
+ }
+}

@@ -1,0 +1,664 @@
+[
+ {
+  "qid": "employees",
+  "expect": [
+   "value",
+   "total_employees",
+   2450,
+   "FY2023-24",
+   null,
+   "Veridian_Sustainability_Report_FY2023-24.pdf"
+  ],
+  "variants": [
+   "What is the total number of employees?",
+   "Employee headcount at the end of the year",
+   "Please state the size of your workforce (number of people on payroll)"
+  ]
+ },
+ {
+  "qid": "women",
+  "expect": [
+   "value",
+   "female_employees",
+   931,
+   "FY2023-24",
+   null,
+   "Veridian_Sustainability_Report_FY2023-24.pdf"
+  ],
+  "variants": [
+   "How many women employees does the company have?",
+   "Number of female workforce members",
+   "Count of women on the company payroll"
+  ]
+ },
+ {
+  "qid": "women_pct",
+  "expect": [
+   "conflict",
+   "female_employee_pct"
+  ],
+  "variants": [
+   "What percentage of employees are women?",
+   "Gender diversity: share of women in workforce (%)",
+   "Female representation in the workforce"
+  ]
+ },
+ {
+  "qid": "ltifr",
+  "expect": [
+   "value",
+   "ltifr",
+   0.42,
+   "FY2023-24",
+   null,
+   "Veridian_Sustainability_Report_FY2023-24.pdf"
+  ],
+  "variants": [
+   "What is the Lost Time Injury Frequency Rate (LTIFR)?",
+   "Report your injury frequency rate for the year",
+   "Lost-time injury rate per million hours worked"
+  ]
+ },
+ {
+  "qid": "fatal",
+  "expect": [
+   "value",
+   "fatalities",
+   0,
+   "FY2023-24",
+   null,
+   "Veridian_Sustainability_Report_FY2023-24.pdf"
+  ],
+  "variants": [
+   "How many work-related fatalities occurred?",
+   "Number of workplace deaths",
+   "Total employee fatalities in the reporting year"
+  ]
+ },
+ {
+  "qid": "train",
+  "expect": [
+   "value",
+   "training_hours",
+   61250,
+   "FY2023-24",
+   null,
+   "Veridian_Sustainability_Report_FY2023-24.pdf"
+  ],
+  "variants": [
+   "Total training hours provided to employees",
+   "How many hours of employee training were delivered?",
+   "Report learning and development hours for the year"
+  ]
+ },
+ {
+  "qid": "board",
+  "expect": [
+   "value",
+   "board_size",
+   9,
+   "FY2023-24",
+   null,
+   "Veridian_Sustainability_Report_FY2023-24.pdf"
+  ],
+  "variants": [
+   "What is the size of the board?",
+   "Total number of directors on the board",
+   "How many members sit on your Board of Directors?"
+  ]
+ },
+ {
+  "qid": "indep",
+  "expect": [
+   "value",
+   "independent_directors",
+   5,
+   "FY2023-24",
+   null,
+   "Veridian_Sustainability_Report_FY2023-24.pdf"
+  ],
+  "variants": [
+   "How many independent directors are on the board?",
+   "Number of independent non-executive directors",
+   "Provide the count of independent board members"
+  ]
+ },
+ {
+  "qid": "wdir",
+  "expect": [
+   "value",
+   "women_directors",
+   2,
+   "FY2023-24",
+   null,
+   "Veridian_Sustainability_Report_FY2023-24.pdf"
+  ],
+  "variants": [
+   "How many women directors are on the board?",
+   "Number of female board members",
+   "Women on the board - how many?"
+  ]
+ },
+ {
+  "qid": "corrupt",
+  "expect": [
+   "value",
+   "corruption_incidents",
+   0,
+   "FY2023-24",
+   null,
+   "Veridian_HR_Governance_FY2023-24.docx"
+  ],
+  "variants": [
+   "Number of confirmed incidents of corruption or bribery",
+   "How many corruption cases were reported?",
+   "Report anti-corruption incidents during the year"
+  ]
+ },
+ {
+  "qid": "breach",
+  "expect": [
+   "value",
+   "data_breaches",
+   1,
+   "FY2023-24",
+   null,
+   "Veridian_HR_Governance_FY2023-24.docx"
+  ],
+  "variants": [
+   "How many data breaches occurred?",
+   "Number of cybersecurity incidents",
+   "Report information security breaches in the period"
+  ]
+ },
+ {
+  "qid": "energy",
+  "expect": [
+   "value",
+   "total_energy_consumption",
+   148320,
+   "FY2023-24",
+   null,
+   "Veridian_Sustainability_Report_FY2023-24.pdf"
+  ],
+  "variants": [
+   "What was the total energy consumption?",
+   "Total energy used by the organisation in the reporting year",
+   "State the energy consumed (GJ)"
+  ]
+ },
+ {
+  "qid": "energy_py",
+  "expect": [
+   "value",
+   "total_energy_consumption",
+   151900,
+   "FY2022-23",
+   null,
+   "Veridian_Sustainability_Report_FY2023-24.pdf"
+  ],
+  "variants": [
+   "What was the total energy consumption in FY2022-23?",
+   "Energy consumption for the previous year FY2022-23",
+   "Report energy used in FY2022-23"
+  ]
+ },
+ {
+  "qid": "water",
+  "expect": [
+   "value",
+   "water_consumption",
+   41300,
+   "FY2023-24",
+   null,
+   "Veridian_Sustainability_Report_FY2023-24.pdf"
+  ],
+  "variants": [
+   "What is the total water consumption?",
+   "Water consumed during the year",
+   "Report total water usage (kL)"
+  ]
+ },
+ {
+  "qid": "discharge",
+  "expect": [
+   "value",
+   "water_discharge",
+   13600,
+   "FY2023-24",
+   null,
+   "Veridian_Sustainability_Report_FY2023-24.pdf"
+  ],
+  "variants": [
+   "Total volume of water discharged",
+   "How much treated effluent was discharged?",
+   "Water discharge in the reporting year"
+  ]
+ },
+ {
+  "qid": "waste",
+  "expect": [
+   "value",
+   "waste_generated",
+   1860,
+   "FY2023-24",
+   null,
+   "Veridian_Sustainability_Report_FY2023-24.pdf"
+  ],
+  "variants": [
+   "Total waste generated",
+   "How much waste did the company generate?",
+   "Report total waste produced in tonnes"
+  ]
+ },
+ {
+  "qid": "recycled",
+  "expect": [
+   "value",
+   "waste_recycled",
+   1240,
+   "FY2023-24",
+   null,
+   "Veridian_Sustainability_Report_FY2023-24.pdf"
+  ],
+  "variants": [
+   "How much waste was recycled?",
+   "Waste diverted from disposal through recycling",
+   "Quantity of recycled waste"
+  ]
+ },
+ {
+  "qid": "haz",
+  "expect": [
+   "value",
+   "hazardous_waste",
+   62,
+   "FY2023-24",
+   null,
+   "Veridian_Energy_Water_Workbook_FY2023-24.xlsx"
+  ],
+  "variants": [
+   "How much hazardous waste was generated?",
+   "Hazardous waste quantity",
+   "Report hazardous waste generated (tonnes)"
+  ]
+ },
+ {
+  "qid": "rev",
+  "expect": [
+   "value",
+   "revenue",
+   1845,
+   "FY2023-24",
+   null,
+   "Veridian_Sustainability_Report_FY2023-24.pdf"
+  ],
+  "variants": [
+   "What is the revenue from operations?",
+   "Total turnover for the year",
+   "Report net revenue (INR crore)"
+  ]
+ },
+ {
+  "qid": "prod",
+  "expect": [
+   "value",
+   "production_volume",
+   9400,
+   "FY2023-24",
+   null,
+   "Veridian_Sustainability_Report_FY2023-24.pdf"
+  ],
+  "variants": [
+   "What is the total production volume?",
+   "Total production output in tonnes",
+   "How much product was manufactured?"
+  ]
+ },
+ {
+  "qid": "elec_pune",
+  "expect": [
+   "value",
+   "electricity_consumption",
+   6200000,
+   "FY2023-24",
+   "pune",
+   "Veridian_Energy_Water_Workbook_FY2023-24.xlsx"
+  ],
+  "variants": [
+   "Electricity consumption at the Pune Plant",
+   "How much grid electricity did the Pune facility use?",
+   "Pune site power consumption"
+  ]
+ },
+ {
+  "qid": "elec_cbe",
+  "expect": [
+   "value",
+   "electricity_consumption",
+   4800000,
+   "FY2023-24",
+   "coimbatore",
+   "Veridian_Energy_Water_Workbook_FY2023-24.xlsx"
+  ],
+  "variants": [
+   "Electricity consumption at the Coimbatore Plant",
+   "How much electricity did the Coimbatore facility consume?",
+   "Coimbatore site electricity use"
+  ]
+ },
+ {
+  "qid": "renew_pune",
+  "expect": [
+   "value",
+   "renewable_electricity",
+   2000000,
+   "FY2023-24",
+   "pune",
+   "Veridian_Energy_Water_Workbook_FY2023-24.xlsx"
+  ],
+  "variants": [
+   "Renewable electricity consumed at the Pune Plant",
+   "How much solar power did the Pune site use?",
+   "Pune plant renewable energy consumption"
+  ]
+ },
+ {
+  "qid": "diesel_pune",
+  "expect": [
+   "value",
+   "diesel_consumption",
+   52000,
+   "FY2023-24",
+   "pune",
+   "Veridian_Pune_Fuel_Record_SCANNED.pdf"
+  ],
+  "variants": [
+   "Diesel consumption at the Pune Plant",
+   "How much diesel did the Pune facility consume?",
+   "Pune site diesel used"
+  ]
+ },
+ {
+  "qid": "diesel_cbe",
+  "expect": [
+   "value",
+   "diesel_consumption",
+   31000,
+   "FY2023-24",
+   "coimbatore",
+   "Veridian_Energy_Water_Workbook_FY2023-24.xlsx"
+  ],
+  "variants": [
+   "Diesel consumption at the Coimbatore Plant",
+   "How much diesel did the Coimbatore facility consume?",
+   "Coimbatore site diesel used"
+  ]
+ },
+ {
+  "qid": "gas_pune",
+  "expect": [
+   "value",
+   "natural_gas_consumption",
+   215000,
+   "FY2023-24",
+   "pune",
+   "Veridian_Pune_Fuel_Record_SCANNED.pdf"
+  ],
+  "variants": [
+   "Natural gas consumption at the Pune Plant",
+   "How much natural gas did the Pune facility use?",
+   "Pune site natural gas consumed"
+  ]
+ },
+ {
+  "qid": "wd_pune",
+  "expect": [
+   "conflict",
+   "water_withdrawal"
+  ],
+  "variants": [
+   "Water withdrawal at the Pune Plant",
+   "How much water was withdrawn at the Pune facility?",
+   "Pune site water drawn"
+  ]
+ },
+ {
+  "qid": "wd_cbe",
+  "expect": [
+   "value",
+   "water_withdrawal",
+   16700,
+   "FY2023-24",
+   "coimbatore",
+   "Veridian_Energy_Water_Workbook_FY2023-24.xlsx"
+  ],
+  "variants": [
+   "Water withdrawal at the Coimbatore Plant",
+   "How much water was withdrawn at the Coimbatore facility?",
+   "Coimbatore site water drawn"
+  ]
+ },
+ {
+  "qid": "scope1",
+  "expect": [
+   "value",
+   "scope1_emissions",
+   656.5696,
+   "FY2023-24",
+   null,
+   "calc"
+  ],
+  "variants": [
+   "What are your Scope 1 GHG emissions?",
+   "Report direct greenhouse gas emissions (Scope 1) in tCO2e",
+   "Total Scope 1 emissions for the year"
+  ]
+ },
+ {
+  "qid": "scope2l",
+  "expect": [
+   "value",
+   "scope2_location",
+   7997.0,
+   "FY2023-24",
+   null,
+   "calc"
+  ],
+  "variants": [
+   "What are your Scope 2 location-based emissions?",
+   "Report Scope 2 emissions (location-based)",
+   "Indirect emissions from purchased electricity, location-based"
+  ]
+ },
+ {
+  "qid": "scope2m",
+  "expect": [
+   "value",
+   "scope2_market",
+   6543.0,
+   "FY2023-24",
+   null,
+   "calc"
+  ],
+  "variants": [
+   "What are your Scope 2 market-based emissions?",
+   "Report Scope 2 emissions (market-based)",
+   "Indirect emissions from purchased electricity, market-based"
+  ]
+ },
+ {
+  "qid": "scope3",
+  "expect": [
+   "insufficient"
+  ],
+  "variants": [
+   "What are your Scope 3 emissions?",
+   "Report value chain (Scope 3) greenhouse gas emissions",
+   "Total other indirect Scope 3 emissions in tCO2e"
+  ]
+ },
+ {
+  "qid": "p_anticorr",
+  "expect": [
+   "yes",
+   "anti_corruption_policy",
+   "Veridian_Sustainability_Report_FY2023-24.pdf"
+  ],
+  "variants": [
+   "Does the company have an anti-corruption or anti-bribery policy?",
+   "Is there a code of conduct and whistle-blower mechanism?",
+   "Describe your ethics and anti-bribery framework"
+  ]
+ },
+ {
+  "qid": "p_ohs",
+  "expect": [
+   "yes",
+   "health_safety_policy",
+   "Veridian_Sustainability_Report_FY2023-24.pdf"
+  ],
+  "variants": [
+   "Does the company have an occupational health and safety management system?",
+   "Are your plants certified to ISO 45001?",
+   "Describe your workplace health and safety certification"
+  ]
+ },
+ {
+  "qid": "p_env",
+  "expect": [
+   "yes",
+   "environment_policy",
+   "Veridian_Sustainability_Report_FY2023-24.pdf"
+  ],
+  "variants": [
+   "Does the company have an environmental management certification (ISO 14001)?",
+   "Is there an environmental or climate policy?",
+   "Describe your environmental management system"
+  ]
+ },
+ {
+  "qid": "p_div",
+  "expect": [
+   "yes",
+   "diversity_policy",
+   "Veridian_HR_Governance_FY2023-24.docx"
+  ],
+  "variants": [
+   "Does the company have a diversity and equal opportunity policy?",
+   "Is there a non-discrimination policy?",
+   "Describe your diversity and inclusion approach"
+  ]
+ },
+ {
+  "qid": "p_zld",
+  "expect": [
+   "yes",
+   "water_management",
+   "Veridian_Sustainability_Report_FY2023-24.pdf"
+  ],
+  "variants": [
+   "Does any plant operate zero liquid discharge or effluent treatment?",
+   "Is there a water recycling or ZLD system?",
+   "Describe your water management and effluent treatment"
+  ]
+ },
+ {
+  "qid": "p_hr",
+  "expect": [
+   "insufficient"
+  ],
+  "variants": [
+   "Does the company have a human rights policy?",
+   "Is there a policy on child labour and forced labour?",
+   "Describe your human rights due diligence"
+  ]
+ },
+ {
+  "qid": "p_priv",
+  "expect": [
+   "insufficient"
+  ],
+  "variants": [
+   "Does the company have a data privacy or cybersecurity policy?",
+   "Is the organisation ISO 27001 certified?",
+   "Describe your information security framework"
+  ]
+ },
+ {
+  "qid": "p_board",
+  "expect": [
+   "insufficient"
+  ],
+  "variants": [
+   "Does the board have a sustainability committee?",
+   "Is there an ESG committee overseeing sustainability?",
+   "Describe board oversight of ESG"
+  ]
+ },
+ {
+  "qid": "x_bio",
+  "expect": [
+   "insufficient"
+  ],
+  "variants": [
+   "What was the impact on biodiversity at your sites?",
+   "Describe biodiversity impact assessments",
+   "Hectares of habitat restored"
+  ]
+ },
+ {
+  "qid": "x_plastic",
+  "expect": [
+   "insufficient"
+  ],
+  "variants": [
+   "Total plastic packaging used",
+   "Quantity of plastic waste in tonnes",
+   "Plastic packaging weight"
+  ]
+ },
+ {
+  "qid": "x_compl",
+  "expect": [
+   "insufficient"
+  ],
+  "variants": [
+   "Number of customer complaints received",
+   "How many consumer complaints were filed?",
+   "Customer complaints pending resolution"
+  ]
+ },
+ {
+  "qid": "int_rev",
+  "expect": [
+   "value",
+   "intensity_revenue",
+   4.6903,
+   "FY2023-24",
+   null,
+   "calc"
+  ],
+  "variants": [
+   "What is the combined Scope 1 and Scope 2 intensity per rupee crore of revenue?",
+   "GHG emissions intensity per INR crore turnover",
+   "Emission intensity (Scope 1+2 location-based per INR crore)"
+  ]
+ },
+ {
+  "qid": "int_prod",
+  "expect": [
+   "value",
+   "intensity_production",
+   0.9206,
+   "FY2023-24",
+   null,
+   "calc"
+  ],
+  "variants": [
+   "What is the GHG emission intensity per tonne of production?",
+   "Emissions per tonne of product manufactured",
+   "Scope 1+2 location-based tCO2e per tonne produced"
+  ]
+ }
+]

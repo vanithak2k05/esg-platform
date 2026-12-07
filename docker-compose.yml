@@ -1,0 +1,10 @@
+services:
+  esg:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      - ESG_API_KEY=${ESG_API_KEY:-}
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+    volumes: ["esg-data:/data"]
+volumes:
+  esg-data:

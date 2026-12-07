@@ -1,0 +1,27 @@
+flowchart LR
+  UI[React dashboard<br/>Vite + Tailwind + Recharts] -->|REST /api| API[FastAPI]
+  API --> ORCH
+  subgraph Agents[12 registered agents]
+    ORCH[Orchestrator<br/>checkpoint + retry + resume] --> PLAN[Planner]
+    ORCH --> RES[Research]
+    ORCH --> WS[Web Search]
+    ORCH --> WSC[Web Scraping<br/>robots.txt + rate limit]
+    ORCH --> EXT[Document Extraction<br/>PDF/OCR/XLSX/DOCX]
+    ORCH --> RAG[RAG<br/>BM25 + semantic + dedupe]
+    ORCH --> CALC[Calculation<br/>+ conflict gate]
+    ORCH --> MAP[ESG Mapping<br/>questionnaire auto-fill]
+    ORCH --> COMP[Compliance]
+    ORCH --> VER[Verification]
+    ORCH --> REP[Report Generation]
+  end
+  MAP -. agent call .-> RAG
+  EXT --> DB[(SQLite<br/>documents, chunks, metrics,<br/>answers, calculations, conflicts,<br/>agent_runs, llm_calls, tool_calls, audit)]
+  RAG --> DB
+  CALC --> DB
+  MAP --> DB
+  VER --> DB
+  WSC --> WEB[(Public web)]
+  WS --> WEB
+  CALC --> EF[[versioned emission factors]]
+  COMP --> FW[[frameworks.json]]
+  MAP -. optional .-> LLM[LLM API<br/>tokens, latency, cost tracked]

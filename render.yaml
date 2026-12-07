@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: esg-intelligence-platform
+    runtime: docker
+    plan: starter          # a persistent disk needs a paid plan; on free plans data resets on redeploy
+    healthCheckPath: /api/health
+    disk: { name: esg-data, mountPath: /data, sizeGB: 1 }
+    envVars:
+      - { key: ESG_API_KEY, sync: false }
+      - { key: ANTHROPIC_API_KEY, sync: false }

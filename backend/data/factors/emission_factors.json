@@ -1,0 +1,43 @@
+{
+  "version": "ref-2026.12",
+  "note": "Factors are versioned and each one carries its source and verification status. 'verified_primary' = value read from the official publication itself. 'mirror_of_official' = value read from a third-party page that reproduces the official table; confirm against the official file before external assurance. Checked 2026-12-07.",
+  "factors": [
+    {"id": "EF-DIESEL-L-DEFRA2026", "activity": "diesel_consumption", "unit": "litres", "kgco2e_per_unit": 2.66155, "scope": 1,
+     "source": "UK DESNZ/DEFRA GHG Conversion Factors 2026 - diesel, 100% mineral diesel (Indian retail diesel is not a UK biofuel blend)",
+     "source_url": "https://www.gov.uk/government/collections/government-conversion-factors-for-company-reporting", "read_from": "https://secrreporting.co.uk/tools/defra-conversion-factors",
+     "version": "DEFRA-2026", "verification": "mirror_of_official", "verified": false, "alt": "average biofuel blend 2.58354"},
+    {"id": "EF-NATGAS-M3-DEFRA2026", "activity": "natural_gas_consumption", "unit": "m3", "kgco2e_per_unit": 2.02633, "scope": 1,
+     "source": "UK DESNZ/DEFRA GHG Conversion Factors 2026 - natural gas, per cubic metre (average mix)",
+     "source_url": "https://www.gov.uk/government/collections/government-conversion-factors-for-company-reporting", "read_from": "https://secrreporting.co.uk/tools/defra-conversion-factors",
+     "version": "DEFRA-2026", "verification": "mirror_of_official", "verified": false, "alt": "100% mineral blend 2.04987"},
+    {"id": "EF-GRID-IN-CEA-V20-FY2023-24", "activity": "electricity_consumption", "unit": "kWh", "kgco2e_per_unit": 0.727, "scope": 2, "region": "IN", "fiscal_year": "FY2023-24",
+     "source": "Central Electricity Authority, CO2 Baseline Database for the Indian Power Sector, Version 20.0 (Dec 2024): weighted average grid emission factor FY2023-24, including cross-border transfers (0.727 tCO2/MWh; excluding cross-border: 0.729)",
+     "source_url": "https://cea.nic.in/api/cdm-report-version/view-pdf/en/76", "read_from": "https://cea.nic.in/api/cdm-report-version/view-pdf/en/76",
+     "version": "CEA-v20.0", "verification": "verified_primary", "verified": true, "alt": "excluding cross-border 0.729"},
+    {"id": "EF-AIR-PKM-DEFRA2026", "activity": "air_travel_pkm", "unit": "pkm", "kgco2e_per_unit": 0.14253, "scope": 3, "scope3_category": "3.6 Business travel",
+     "source": "UK DESNZ/DEFRA 2026 - business travel, air, international (non-UK to non-UK) average passenger, WITH radiative forcing, excluding well-to-tank",
+     "source_url": "https://www.gov.uk/government/collections/government-conversion-factors-for-company-reporting", "read_from": "https://greencalculus.com/data/defra-emission-factors/",
+     "version": "DEFRA-2026", "verification": "mirror_of_official", "verified": false, "alt": "without RF 0.0842"},
+    {"id": "EF-COMMUTE-KM-DEFRA2026", "activity": "employee_commute_km", "unit": "km", "kgco2e_per_unit": 0.16152, "scope": 3, "scope3_category": "3.7 Employee commuting",
+     "source": "UK DESNZ/DEFRA 2026 - average car (petrol, engine size unknown), per vehicle-km; assumes single occupancy",
+     "source_url": "https://www.gov.uk/government/collections/government-conversion-factors-for-company-reporting", "read_from": "https://greencalculus.com/data/defra-emission-factors/",
+     "version": "DEFRA-2026", "verification": "mirror_of_official", "verified": false}
+  ],
+  "scope3_categories": [
+    {"id": "3.1", "name": "Purchased goods and services", "status": "unsupported", "needs": "spend or physical quantity by product + EEIO/product factors"},
+    {"id": "3.2", "name": "Capital goods", "status": "unsupported", "needs": "capex spend + EEIO factors"},
+    {"id": "3.3", "name": "Fuel- and energy-related activities (not in Scope 1/2)", "status": "unsupported", "needs": "well-to-tank and T&D loss factors"},
+    {"id": "3.4", "name": "Upstream transportation and distribution", "status": "unsupported", "needs": "tonne-km by mode"},
+    {"id": "3.5", "name": "Waste generated in operations", "status": "unsupported", "needs": "waste by disposal route + route-specific factors (the platform extracts waste totals but not disposal route)"},
+    {"id": "3.6", "name": "Business travel", "status": "supported_partial", "metrics": ["air_travel_pkm"], "needs": "air passenger-km (rail/road/hotel not supported)"},
+    {"id": "3.7", "name": "Employee commuting", "status": "supported_partial", "metrics": ["employee_commute_km"], "needs": "vehicle-km (mode split not supported; assumes average car)"},
+    {"id": "3.8", "name": "Upstream leased assets", "status": "unsupported", "needs": "leased asset energy data"},
+    {"id": "3.9", "name": "Downstream transportation and distribution", "status": "unsupported", "needs": "tonne-km by mode"},
+    {"id": "3.10", "name": "Processing of sold products", "status": "unsupported", "needs": "customer processing data"},
+    {"id": "3.11", "name": "Use of sold products", "status": "unsupported", "needs": "product use-phase energy data"},
+    {"id": "3.12", "name": "End-of-life treatment of sold products", "status": "unsupported", "needs": "product mass + disposal mix"},
+    {"id": "3.13", "name": "Downstream leased assets", "status": "unsupported", "needs": "leased asset energy data"},
+    {"id": "3.14", "name": "Franchises", "status": "unsupported", "needs": "franchise energy data"},
+    {"id": "3.15", "name": "Investments", "status": "unsupported", "needs": "investee emissions (PCAF)"}
+  ]
+}

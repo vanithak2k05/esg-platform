@@ -1,0 +1,631 @@
+{
+ "dataset": "SYNTHETIC Veridian Textiles corpus (5 docs: digital PDF, multi-sheet XLSX w/ merged+hidden+formula, DOCX, scanned PDF, press release) - see README",
+ "generated_utc": "2026-12-07T06:27:51+00:00",
+ "extraction": {
+  "tp": 55,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "per_document": {
+   "Veridian_Sustainability_Report_FY2023-24.pdf": {
+    "tp": 24,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "Veridian_Energy_Water_Workbook_FY2023-24.xlsx": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "Veridian_HR_Governance_FY2023-24.docx": {
+    "tp": 12,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "Veridian_Pune_Fuel_Record_SCANNED.pdf": {
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "Veridian_Press_Release_Apr2024.txt": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  "labelled_metrics": 55
+ },
+ "autofill": {
+  "accuracy": 0.9111,
+  "questions": 180,
+  "dev_questionnaires_A_B": {
+   "questions": 90,
+   "accuracy": 1.0,
+   "by_category": {
+    "numeric": {
+     "n": 52,
+     "correct": 52,
+     "accuracy": 1.0
+    },
+    "seeded_conflict": {
+     "n": 4,
+     "correct": 4,
+     "accuracy": 1.0
+    },
+    "calculated": {
+     "n": 10,
+     "correct": 10,
+     "accuracy": 1.0
+    },
+    "missing_evidence": {
+     "n": 14,
+     "correct": 14,
+     "accuracy": 1.0
+    },
+    "policy_yes_no": {
+     "n": 10,
+     "correct": 10,
+     "accuracy": 1.0
+    }
+   }
+  },
+  "holdout_questionnaire_C": {
+   "questions": 45,
+   "accuracy": 0.8222,
+   "by_category": {
+    "numeric": {
+     "n": 26,
+     "correct": 18,
+     "accuracy": 0.6923
+    },
+    "seeded_conflict": {
+     "n": 2,
+     "correct": 2,
+     "accuracy": 1.0
+    },
+    "calculated": {
+     "n": 5,
+     "correct": 5,
+     "accuracy": 1.0
+    },
+    "missing_evidence": {
+     "n": 7,
+     "correct": 7,
+     "accuracy": 1.0
+    },
+    "policy_yes_no": {
+     "n": 5,
+     "correct": 5,
+     "accuracy": 1.0
+    }
+   }
+  },
+  "holdout2_questionnaire_D": {
+   "questions": 45,
+   "accuracy": 0.8222,
+   "by_category": {
+    "numeric": {
+     "n": 26,
+     "correct": 18,
+     "accuracy": 0.6923
+    },
+    "seeded_conflict": {
+     "n": 2,
+     "correct": 2,
+     "accuracy": 1.0
+    },
+    "calculated": {
+     "n": 5,
+     "correct": 5,
+     "accuracy": 1.0
+    },
+    "missing_evidence": {
+     "n": 7,
+     "correct": 7,
+     "accuracy": 1.0
+    },
+    "policy_yes_no": {
+     "n": 5,
+     "correct": 5,
+     "accuracy": 1.0
+    }
+   }
+  },
+  "errors_D": [
+   {
+    "qid": "employees",
+    "question": "What was the number of staff on the payroll at year end?",
+    "expected": [
+     "value",
+     "total_employees",
+     2450,
+     "FY2023-24",
+     null,
+     "Veridian_Sustainability_Report_FY2023-24.pdf"
+    ],
+    "status": "insufficient",
+    "answer": "Insufficient information in the uploaded evidence to answer this question. This is treated as a missing disclosure, not "
+   },
+   {
+    "qid": "ltifr",
+    "question": "Lost-time injuries per million man-hours",
+    "expected": [
+     "value",
+     "ltifr",
+     0.42,
+     "FY2023-24",
+     null,
+     "Veridian_Sustainability_Report_FY2023-24.pdf"
+    ],
+    "status": "insufficient",
+    "answer": "Insufficient information in the uploaded evidence to answer this question. This is treated as a missing disclosure, not "
+   },
+   {
+    "qid": "fatal",
+    "question": "Were there any fatal accidents involving employees? State the number",
+    "expected": [
+     "value",
+     "fatalities",
+     0,
+     "FY2023-24",
+     null,
+     "Veridian_Sustainability_Report_FY2023-24.pdf"
+    ],
+    "status": "insufficient",
+    "answer": "Insufficient information in the uploaded evidence to answer this question. This is treated as a missing disclosure, not "
+   },
+   {
+    "qid": "board",
+    "question": "Number of seats on the board",
+    "expected": [
+     "value",
+     "board_size",
+     9,
+     "FY2023-24",
+     null,
+     "Veridian_Sustainability_Report_FY2023-24.pdf"
+    ],
+    "status": "insufficient",
+    "answer": "Insufficient information in the uploaded evidence to answer this question. This is treated as a missing disclosure, not "
+   },
+   {
+    "qid": "wdir",
+    "question": "Number of women serving as directors",
+    "expected": [
+     "value",
+     "women_directors",
+     2,
+     "FY2023-24",
+     null,
+     "Veridian_Sustainability_Report_FY2023-24.pdf"
+    ],
+    "status": "answered",
+    "answer": "931 - FY2023-24"
+   },
+   {
+    "qid": "breach",
+    "question": "How many cyber incidents or data leaks happened?",
+    "expected": [
+     "value",
+     "data_breaches",
+     1,
+     "FY2023-24",
+     null,
+     "Veridian_HR_Governance_FY2023-24.docx"
+    ],
+    "status": "insufficient",
+    "answer": "Insufficient information in the uploaded evidence to answer this question. This is treated as a missing disclosure, not "
+   },
+   {
+    "qid": "diesel_pune",
+    "question": "Pune plant diesel usage",
+    "expected": [
+     "value",
+     "diesel_consumption",
+     52000,
+     "FY2023-24",
+     "pune",
+     "Veridian_Pune_Fuel_Record_SCANNED.pdf"
+    ],
+    "status": "insufficient",
+    "answer": "Insufficient information in the uploaded evidence to answer this question. This is treated as a missing disclosure, not "
+   },
+   {
+    "qid": "diesel_cbe",
+    "question": "Coimbatore plant diesel usage",
+    "expected": [
+     "value",
+     "diesel_consumption",
+     31000,
+     "FY2023-24",
+     "coimbatore",
+     "Veridian_Energy_Water_Workbook_FY2023-24.xlsx"
+    ],
+    "status": "insufficient",
+    "answer": "Insufficient information in the uploaded evidence to answer this question. This is treated as a missing disclosure, not "
+   }
+  ],
+  "errors_C": [
+   {
+    "qid": "women",
+    "question": "Number of employees who identify as female",
+    "expected": [
+     "value",
+     "female_employees",
+     931,
+     "FY2023-24",
+     null,
+     "Veridian_Sustainability_Report_FY2023-24.pdf"
+    ],
+    "status": "answered",
+    "answer": "2,450 - FY2023-24"
+   },
+   {
+    "qid": "ltifr",
+    "question": "Frequency rate of injuries resulting in lost working time",
+    "expected": [
+     "value",
+     "ltifr",
+     0.42,
+     "FY2023-24",
+     null,
+     "Veridian_Sustainability_Report_FY2023-24.pdf"
+    ],
+    "status": "insufficient",
+    "answer": "Insufficient information in the uploaded evidence to answer this question. This is treated as a missing disclosure, not "
+   },
+   {
+    "qid": "train",
+    "question": "Aggregate hours spent on employee skill development",
+    "expected": [
+     "value",
+     "training_hours",
+     61250,
+     "FY2023-24",
+     null,
+     "Veridian_Sustainability_Report_FY2023-24.pdf"
+    ],
+    "status": "insufficient",
+    "answer": "Insufficient information in the uploaded evidence to answer this question. This is treated as a missing disclosure, not "
+   },
+   {
+    "qid": "breach",
+    "question": "Instances of data privacy or security breach",
+    "expected": [
+     "value",
+     "data_breaches",
+     1,
+     "FY2023-24",
+     null,
+     "Veridian_HR_Governance_FY2023-24.docx"
+    ],
+    "status": "insufficient",
+    "answer": "Insufficient information in the uploaded evidence to answer this question. This is treated as a missing disclosure, not "
+   },
+   {
+    "qid": "discharge",
+    "question": "Effluent or wastewater released after treatment",
+    "expected": [
+     "value",
+     "water_discharge",
+     13600,
+     "FY2023-24",
+     null,
+     "Veridian_Sustainability_Report_FY2023-24.pdf"
+    ],
+    "status": "answered",
+    "answer": "Environment The Coimbatore Plant operates a zero liquid discharge (ZLD) system supported by an effluent treatment plant."
+   },
+   {
+    "qid": "prod",
+    "question": "Output produced by the company in the period",
+    "expected": [
+     "value",
+     "production_volume",
+     9400,
+     "FY2023-24",
+     null,
+     "Veridian_Sustainability_Report_FY2023-24.pdf"
+    ],
+    "status": "insufficient",
+    "answer": "Insufficient information in the uploaded evidence to answer this question. This is treated as a missing disclosure, not "
+   },
+   {
+    "qid": "elec_pune",
+    "question": "Grid power drawn at the Pune plant",
+    "expected": [
+     "value",
+     "electricity_consumption",
+     6200000,
+     "FY2023-24",
+     "pune",
+     "Veridian_Energy_Water_Workbook_FY2023-24.xlsx"
+    ],
+    "status": "insufficient",
+    "answer": "Insufficient information in the uploaded evidence to answer this question. This is treated as a missing disclosure, not "
+   },
+   {
+    "qid": "elec_cbe",
+    "question": "Grid power drawn at the Coimbatore plant",
+    "expected": [
+     "value",
+     "electricity_consumption",
+     4800000,
+     "FY2023-24",
+     "coimbatore",
+     "Veridian_Energy_Water_Workbook_FY2023-24.xlsx"
+    ],
+    "status": "insufficient",
+    "answer": "Insufficient information in the uploaded evidence to answer this question. This is treated as a missing disclosure, not "
+   }
+  ],
+  "errors": [
+   {
+    "qid": "women",
+    "question": "Number of employees who identify as female",
+    "expected": [
+     "value",
+     "female_employees",
+     931,
+     "FY2023-24",
+     null,
+     "Veridian_Sustainability_Report_FY2023-24.pdf"
+    ],
+    "status": "answered",
+    "answer": "2,450 - FY2023-24"
+   },
+   {
+    "qid": "ltifr",
+    "question": "Frequency rate of injuries resulting in lost working time",
+    "expected": [
+     "value",
+     "ltifr",
+     0.42,
+     "FY2023-24",
+     null,
+     "Veridian_Sustainability_Report_FY2023-24.pdf"
+    ],
+    "status": "insufficient",
+    "answer": "Insufficient information in the uploaded evidence to answer this question. This is treated as a missing disclosure, not "
+   },
+   {
+    "qid": "train",
+    "question": "Aggregate hours spent on employee skill development",
+    "expected": [
+     "value",
+     "training_hours",
+     61250,
+     "FY2023-24",
+     null,
+     "Veridian_Sustainability_Report_FY2023-24.pdf"
+    ],
+    "status": "insufficient",
+    "answer": "Insufficient information in the uploaded evidence to answer this question. This is treated as a missing disclosure, not "
+   },
+   {
+    "qid": "breach",
+    "question": "Instances of data privacy or security breach",
+    "expected": [
+     "value",
+     "data_breaches",
+     1,
+     "FY2023-24",
+     null,
+     "Veridian_HR_Governance_FY2023-24.docx"
+    ],
+    "status": "insufficient",
+    "answer": "Insufficient information in the uploaded evidence to answer this question. This is treated as a missing disclosure, not "
+   },
+   {
+    "qid": "discharge",
+    "question": "Effluent or wastewater released after treatment",
+    "expected": [
+     "value",
+     "water_discharge",
+     13600,
+     "FY2023-24",
+     null,
+     "Veridian_Sustainability_Report_FY2023-24.pdf"
+    ],
+    "status": "answered",
+    "answer": "Environment The Coimbatore Plant operates a zero liquid discharge (ZLD) system supported by an effluent treatment plant."
+   },
+   {
+    "qid": "prod",
+    "question": "Output produced by the company in the period",
+    "expected": [
+     "value",
+     "production_volume",
+     9400,
+     "FY2023-24",
+     null,
+     "Veridian_Sustainability_Report_FY2023-24.pdf"
+    ],
+    "status": "insufficient",
+    "answer": "Insufficient information in the uploaded evidence to answer this question. This is treated as a missing disclosure, not "
+   },
+   {
+    "qid": "elec_pune",
+    "question": "Grid power drawn at the Pune plant",
+    "expected": [
+     "value",
+     "electricity_consumption",
+     6200000,
+     "FY2023-24",
+     "pune",
+     "Veridian_Energy_Water_Workbook_FY2023-24.xlsx"
+    ],
+    "status": "insufficient",
+    "answer": "Insufficient information in the uploaded evidence to answer this question. This is treated as a missing disclosure, not "
+   },
+   {
+    "qid": "elec_cbe",
+    "question": "Grid power drawn at the Coimbatore plant",
+    "expected": [
+     "value",
+     "electricity_consumption",
+     4800000,
+     "FY2023-24",
+     "coimbatore",
+     "Veridian_Energy_Water_Workbook_FY2023-24.xlsx"
+    ],
+    "status": "insufficient",
+    "answer": "Insufficient information in the uploaded evidence to answer this question. This is treated as a missing disclosure, not "
+   },
+   {
+    "qid": "employees",
+    "question": "What was the number of staff on the payroll at year end?",
+    "expected": [
+     "value",
+     "total_employees",
+     2450,
+     "FY2023-24",
+     null,
+     "Veridian_Sustainability_Report_FY2023-24.pdf"
+    ],
+    "status": "insufficient",
+    "answer": "Insufficient information in the uploaded evidence to answer this question. This is treated as a missing disclosure, not "
+   },
+   {
+    "qid": "ltifr",
+    "question": "Lost-time injuries per million man-hours",
+    "expected": [
+     "value",
+     "ltifr",
+     0.42,
+     "FY2023-24",
+     null,
+     "Veridian_Sustainability_Report_FY2023-24.pdf"
+    ],
+    "status": "insufficient",
+    "answer": "Insufficient information in the uploaded evidence to answer this question. This is treated as a missing disclosure, not "
+   },
+   {
+    "qid": "fatal",
+    "question": "Were there any fatal accidents involving employees? State the number",
+    "expected": [
+     "value",
+     "fatalities",
+     0,
+     "FY2023-24",
+     null,
+     "Veridian_Sustainability_Report_FY2023-24.pdf"
+    ],
+    "status": "insufficient",
+    "answer": "Insufficient information in the uploaded evidence to answer this question. This is treated as a missing disclosure, not "
+   },
+   {
+    "qid": "board",
+    "question": "Number of seats on the board",
+    "expected": [
+     "value",
+     "board_size",
+     9,
+     "FY2023-24",
+     null,
+     "Veridian_Sustainability_Report_FY2023-24.pdf"
+    ],
+    "status": "insufficient",
+    "answer": "Insufficient information in the uploaded evidence to answer this question. This is treated as a missing disclosure, not "
+   },
+   {
+    "qid": "wdir",
+    "question": "Number of women serving as directors",
+    "expected": [
+     "value",
+     "women_directors",
+     2,
+     "FY2023-24",
+     null,
+     "Veridian_Sustainability_Report_FY2023-24.pdf"
+    ],
+    "status": "answered",
+    "answer": "931 - FY2023-24"
+   },
+   {
+    "qid": "breach",
+    "question": "How many cyber incidents or data leaks happened?",
+    "expected": [
+     "value",
+     "data_breaches",
+     1,
+     "FY2023-24",
+     null,
+     "Veridian_HR_Governance_FY2023-24.docx"
+    ],
+    "status": "insufficient",
+    "answer": "Insufficient information in the uploaded evidence to answer this question. This is treated as a missing disclosure, not "
+   },
+   {
+    "qid": "diesel_pune",
+    "question": "Pune plant diesel usage",
+    "expected": [
+     "value",
+     "diesel_consumption",
+     52000,
+     "FY2023-24",
+     "pune",
+     "Veridian_Pune_Fuel_Record_SCANNED.pdf"
+    ],
+    "status": "insufficient",
+    "answer": "Insufficient information in the uploaded evidence to answer this question. This is treated as a missing disclosure, not "
+   },
+   {
+    "qid": "diesel_cbe",
+    "question": "Coimbatore plant diesel usage",
+    "expected": [
+     "value",
+     "diesel_consumption",
+     31000,
+     "FY2023-24",
+     "coimbatore",
+     "Veridian_Energy_Water_Workbook_FY2023-24.xlsx"
+    ],
+    "status": "insufficient",
+    "answer": "Insufficient information in the uploaded evidence to answer this question. This is treated as a missing disclosure, not "
+   }
+  ]
+ },
+ "evidence": {
+  "coverage": 0.9695,
+  "answered_with_evidence": [
+   127,
+   131
+  ],
+  "retrieval_accuracy": 1.0,
+  "retrieval_checked": [
+   128,
+   128
+  ]
+ },
+ "validation": {
+  "pass_rate": 0.9556,
+  "passed": 172,
+  "total": 180
+ },
+ "ocr": {
+  "Veridian_Pune_Fuel_Record_SCANNED.pdf": {
+   "char_similarity": 1.0,
+   "word_recall": 1.0,
+   "tesseract_mean_confidence": 0.9487
+  }
+ },
+ "pipeline_seconds": 3.7
+}

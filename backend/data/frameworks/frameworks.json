@@ -1,0 +1,40 @@
+{
+  "version": "cfg-1",
+  "note": "Configurable framework mapping (subset of disclosures). Edit this file to add requirements. applies_if is evaluated against workflow context; materiality_topic against context.materiality.",
+  "frameworks": {
+    "BRSR": {"name": "SEBI BRSR (Business Responsibility & Sustainability Report)", "applies_if": {"jurisdiction": ["IN"], "listed": true}},
+    "GRI": {"name": "GRI Standards", "applies_if": {}},
+    "IFRS_S2": {"name": "IFRS S2 Climate-related Disclosures", "applies_if": {"ifrs_s2_adopted": true}},
+    "ESRS": {"name": "ESRS (CSRD)", "applies_if": {"eu_nexus": true}}
+  },
+  "requirements": [
+    {"id": "BRSR-P6-E1", "framework": "BRSR", "title": "Total energy consumption (P6 Essential 1)", "topic": "energy", "metrics": ["total_energy_consumption"]},
+    {"id": "BRSR-P6-E3", "framework": "BRSR", "title": "Water withdrawal, consumption and discharge (P6 Essential 3-4)", "topic": "water", "metrics": ["water_withdrawal", "water_consumption", "water_discharge"]},
+    {"id": "BRSR-P6-E7", "framework": "BRSR", "title": "Scope 1 and Scope 2 GHG emissions (P6 Essential 7)", "topic": "ghg", "metrics": ["scope1_emissions", "scope2_emissions"], "calc_ok": true},
+    {"id": "BRSR-P6-E9", "framework": "BRSR", "title": "Waste generated and recycled (P6 Essential 9)", "topic": "waste", "metrics": ["waste_generated", "waste_recycled"]},
+    {"id": "BRSR-P3-E11", "framework": "BRSR", "title": "Safety: LTIFR and fatalities (P3 Essential 11)", "topic": "safety", "metrics": ["ltifr", "fatalities"]},
+    {"id": "BRSR-P3-E1", "framework": "BRSR", "title": "Employees and workforce training", "topic": "workforce", "metrics": ["total_employees", "training_hours"]},
+    {"id": "BRSR-A-WOMEN", "framework": "BRSR", "title": "Women employees and women directors", "topic": "diversity", "metrics": ["female_employees", "women_directors"],
+     "rules": [{"type": "min", "metric": "women_directors", "min": 1, "label": "At least one woman director (Companies Act s.149 / SEBI LODR reg. 17)"}]},
+    {"id": "BRSR-BOARD", "framework": "BRSR", "title": "Board composition and independence", "topic": "governance_board", "metrics": ["board_size", "independent_directors"],
+     "rules": [{"type": "ratio_gte", "num": "independent_directors", "den": "board_size", "min": 0.3333, "label": "Independent directors >= one-third of the board (SEBI LODR reg. 17(1))"}]},
+    {"id": "BRSR-P1-E9", "framework": "BRSR", "title": "Corruption / bribery cases", "topic": "ethics", "metrics": ["corruption_incidents"], "policies": ["anti_corruption_policy"]},
+    {"id": "BRSR-P5", "framework": "BRSR", "title": "Human rights policy", "topic": "human_rights", "metrics": [], "policies": ["human_rights_policy"]},
+    {"id": "BRSR-P9-E7", "framework": "BRSR", "title": "Data privacy / cyber security incidents", "topic": "data_security", "metrics": ["data_breaches"], "policies": ["data_privacy_policy"]},
+    {"id": "GRI-302-1", "framework": "GRI", "title": "302-1 Energy consumption within the organization", "topic": "energy", "metrics": ["total_energy_consumption"]},
+    {"id": "GRI-303-3", "framework": "GRI", "title": "303-3 Water withdrawal", "topic": "water", "metrics": ["water_withdrawal"]},
+    {"id": "GRI-305-1", "framework": "GRI", "title": "305-1 Direct (Scope 1) GHG emissions", "topic": "ghg", "metrics": ["scope1_emissions"], "calc_ok": true},
+    {"id": "GRI-305-2", "framework": "GRI", "title": "305-2 Energy indirect (Scope 2) GHG emissions", "topic": "ghg", "metrics": ["scope2_location", "scope2_market"], "calc_ok": true},
+    {"id": "GRI-305-3", "framework": "GRI", "title": "305-3 Other indirect (Scope 3) GHG emissions", "topic": "ghg_scope3", "metrics": ["scope3_emissions"], "calc_ok": true},
+    {"id": "GRI-306-3", "framework": "GRI", "title": "306-3 Waste generated", "topic": "waste", "metrics": ["waste_generated"]},
+    {"id": "GRI-403-9", "framework": "GRI", "title": "403-9 Work-related injuries", "topic": "safety", "metrics": ["ltifr", "fatalities"]},
+    {"id": "GRI-404-1", "framework": "GRI", "title": "404-1 Average hours of training", "topic": "workforce", "metrics": ["training_hours"]},
+    {"id": "GRI-405-1", "framework": "GRI", "title": "405-1 Diversity of governance bodies and employees", "topic": "diversity", "metrics": ["female_employees", "women_directors"]},
+    {"id": "GRI-205-3", "framework": "GRI", "title": "205-3 Confirmed incidents of corruption", "topic": "ethics", "metrics": ["corruption_incidents"]},
+    {"id": "GRI-418-1", "framework": "GRI", "title": "418-1 Substantiated complaints concerning breaches of customer privacy", "topic": "data_security", "metrics": ["data_breaches"]},
+    {"id": "S2-29a", "framework": "IFRS_S2", "title": "S2 para 29(a) Absolute gross Scope 1, 2 and 3 GHG emissions", "topic": "ghg", "metrics": ["scope1_emissions", "scope2_location", "scope3_emissions"], "calc_ok": true},
+    {"id": "ESRS-E1-5", "framework": "ESRS", "title": "E1-5 Energy consumption and mix", "topic": "energy", "metrics": ["total_energy_consumption"]},
+    {"id": "ESRS-E1-6", "framework": "ESRS", "title": "E1-6 Gross Scope 1, 2, 3 GHG emissions", "topic": "ghg", "metrics": ["scope1_emissions", "scope2_location", "scope3_emissions"], "calc_ok": true},
+    {"id": "ESRS-S1-6", "framework": "ESRS", "title": "S1-6 Characteristics of employees", "topic": "workforce", "metrics": ["total_employees", "female_employees"]}
+  ]
+}

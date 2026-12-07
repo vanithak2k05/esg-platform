@@ -1,0 +1,397 @@
+{
+ "Veridian_Sustainability_Report_FY2023-24.pdf": [
+  {
+   "metric": "total_employees",
+   "norm_value": 2450,
+   "year": "FY2023-24",
+   "facility": null,
+   "doc": "Veridian_Sustainability_Report_FY2023-24.pdf"
+  },
+  {
+   "metric": "female_employees",
+   "norm_value": 931,
+   "year": "FY2023-24",
+   "facility": null,
+   "doc": "Veridian_Sustainability_Report_FY2023-24.pdf"
+  },
+  {
+   "metric": "female_employee_pct",
+   "norm_value": 38,
+   "year": "FY2023-24",
+   "facility": null,
+   "doc": "Veridian_Sustainability_Report_FY2023-24.pdf"
+  },
+  {
+   "metric": "ltifr",
+   "norm_value": 0.42,
+   "year": "FY2023-24",
+   "facility": null,
+   "doc": "Veridian_Sustainability_Report_FY2023-24.pdf"
+  },
+  {
+   "metric": "fatalities",
+   "norm_value": 0,
+   "year": "FY2023-24",
+   "facility": null,
+   "doc": "Veridian_Sustainability_Report_FY2023-24.pdf"
+  },
+  {
+   "metric": "training_hours",
+   "norm_value": 61250,
+   "year": "FY2023-24",
+   "facility": null,
+   "doc": "Veridian_Sustainability_Report_FY2023-24.pdf"
+  },
+  {
+   "metric": "board_size",
+   "norm_value": 9,
+   "year": "FY2023-24",
+   "facility": null,
+   "doc": "Veridian_Sustainability_Report_FY2023-24.pdf"
+  },
+  {
+   "metric": "independent_directors",
+   "norm_value": 5,
+   "year": "FY2023-24",
+   "facility": null,
+   "doc": "Veridian_Sustainability_Report_FY2023-24.pdf"
+  },
+  {
+   "metric": "women_directors",
+   "norm_value": 2,
+   "year": "FY2023-24",
+   "facility": null,
+   "doc": "Veridian_Sustainability_Report_FY2023-24.pdf"
+  },
+  {
+   "metric": "corruption_incidents",
+   "norm_value": 0,
+   "year": "FY2023-24",
+   "facility": null,
+   "doc": "Veridian_Sustainability_Report_FY2023-24.pdf"
+  },
+  {
+   "metric": "total_energy_consumption",
+   "norm_value": 148320,
+   "year": "FY2023-24",
+   "facility": null,
+   "doc": "Veridian_Sustainability_Report_FY2023-24.pdf"
+  },
+  {
+   "metric": "total_energy_consumption",
+   "norm_value": 151900,
+   "year": "FY2022-23",
+   "facility": null,
+   "doc": "Veridian_Sustainability_Report_FY2023-24.pdf"
+  },
+  {
+   "metric": "water_consumption",
+   "norm_value": 41300,
+   "year": "FY2023-24",
+   "facility": null,
+   "doc": "Veridian_Sustainability_Report_FY2023-24.pdf"
+  },
+  {
+   "metric": "water_consumption",
+   "norm_value": 43050,
+   "year": "FY2022-23",
+   "facility": null,
+   "doc": "Veridian_Sustainability_Report_FY2023-24.pdf"
+  },
+  {
+   "metric": "water_discharge",
+   "norm_value": 13600,
+   "year": "FY2023-24",
+   "facility": null,
+   "doc": "Veridian_Sustainability_Report_FY2023-24.pdf"
+  },
+  {
+   "metric": "water_discharge",
+   "norm_value": 14200,
+   "year": "FY2022-23",
+   "facility": null,
+   "doc": "Veridian_Sustainability_Report_FY2023-24.pdf"
+  },
+  {
+   "metric": "waste_generated",
+   "norm_value": 1860,
+   "year": "FY2023-24",
+   "facility": null,
+   "doc": "Veridian_Sustainability_Report_FY2023-24.pdf"
+  },
+  {
+   "metric": "waste_generated",
+   "norm_value": 1925,
+   "year": "FY2022-23",
+   "facility": null,
+   "doc": "Veridian_Sustainability_Report_FY2023-24.pdf"
+  },
+  {
+   "metric": "waste_recycled",
+   "norm_value": 1240,
+   "year": "FY2023-24",
+   "facility": null,
+   "doc": "Veridian_Sustainability_Report_FY2023-24.pdf"
+  },
+  {
+   "metric": "waste_recycled",
+   "norm_value": 1180,
+   "year": "FY2022-23",
+   "facility": null,
+   "doc": "Veridian_Sustainability_Report_FY2023-24.pdf"
+  },
+  {
+   "metric": "revenue",
+   "norm_value": 1845,
+   "year": "FY2023-24",
+   "facility": null,
+   "doc": "Veridian_Sustainability_Report_FY2023-24.pdf"
+  },
+  {
+   "metric": "revenue",
+   "norm_value": 1712,
+   "year": "FY2022-23",
+   "facility": null,
+   "doc": "Veridian_Sustainability_Report_FY2023-24.pdf"
+  },
+  {
+   "metric": "production_volume",
+   "norm_value": 9400,
+   "year": "FY2023-24",
+   "facility": null,
+   "doc": "Veridian_Sustainability_Report_FY2023-24.pdf"
+  },
+  {
+   "metric": "production_volume",
+   "norm_value": 9150,
+   "year": "FY2022-23",
+   "facility": null,
+   "doc": "Veridian_Sustainability_Report_FY2023-24.pdf"
+  }
+ ],
+ "Veridian_Energy_Water_Workbook_FY2023-24.xlsx": [
+  {
+   "metric": "electricity_consumption",
+   "norm_value": 6200000,
+   "year": "FY2023-24",
+   "facility": "pune",
+   "doc": "Veridian_Energy_Water_Workbook_FY2023-24.xlsx"
+  },
+  {
+   "metric": "electricity_consumption",
+   "norm_value": 6350000,
+   "year": "FY2022-23",
+   "facility": "pune",
+   "doc": "Veridian_Energy_Water_Workbook_FY2023-24.xlsx"
+  },
+  {
+   "metric": "renewable_electricity",
+   "norm_value": 2000000,
+   "year": "FY2023-24",
+   "facility": "pune",
+   "doc": "Veridian_Energy_Water_Workbook_FY2023-24.xlsx"
+  },
+  {
+   "metric": "renewable_electricity",
+   "norm_value": 1800000,
+   "year": "FY2022-23",
+   "facility": "pune",
+   "doc": "Veridian_Energy_Water_Workbook_FY2023-24.xlsx"
+  },
+  {
+   "metric": "electricity_consumption",
+   "norm_value": 4800000,
+   "year": "FY2023-24",
+   "facility": "coimbatore",
+   "doc": "Veridian_Energy_Water_Workbook_FY2023-24.xlsx"
+  },
+  {
+   "metric": "electricity_consumption",
+   "norm_value": 4650000,
+   "year": "FY2022-23",
+   "facility": "coimbatore",
+   "doc": "Veridian_Energy_Water_Workbook_FY2023-24.xlsx"
+  },
+  {
+   "metric": "diesel_consumption",
+   "norm_value": 31000,
+   "year": "FY2023-24",
+   "facility": "coimbatore",
+   "doc": "Veridian_Energy_Water_Workbook_FY2023-24.xlsx"
+  },
+  {
+   "metric": "diesel_consumption",
+   "norm_value": 33500,
+   "year": "FY2022-23",
+   "facility": "coimbatore",
+   "doc": "Veridian_Energy_Water_Workbook_FY2023-24.xlsx"
+  },
+  {
+   "metric": "renewable_electricity",
+   "norm_value": 0,
+   "year": "FY2023-24",
+   "facility": "coimbatore",
+   "doc": "Veridian_Energy_Water_Workbook_FY2023-24.xlsx"
+  },
+  {
+   "metric": "renewable_electricity",
+   "norm_value": 0,
+   "year": "FY2022-23",
+   "facility": "coimbatore",
+   "doc": "Veridian_Energy_Water_Workbook_FY2023-24.xlsx"
+  },
+  {
+   "metric": "water_withdrawal",
+   "norm_value": 38200,
+   "year": "FY2023-24",
+   "facility": "pune",
+   "doc": "Veridian_Energy_Water_Workbook_FY2023-24.xlsx"
+  },
+  {
+   "metric": "water_withdrawal",
+   "norm_value": 16700,
+   "year": "FY2023-24",
+   "facility": "coimbatore",
+   "doc": "Veridian_Energy_Water_Workbook_FY2023-24.xlsx"
+  },
+  {
+   "metric": "hazardous_waste",
+   "norm_value": 62,
+   "year": "FY2023-24",
+   "facility": null,
+   "doc": "Veridian_Energy_Water_Workbook_FY2023-24.xlsx"
+  },
+  {
+   "metric": "water_withdrawal",
+   "norm_value": 41500,
+   "year": "FY2023-24",
+   "facility": "pune",
+   "doc": "Veridian_Energy_Water_Workbook_FY2023-24.xlsx"
+  }
+ ],
+ "Veridian_HR_Governance_FY2023-24.docx": [
+  {
+   "metric": "total_employees",
+   "norm_value": 2450,
+   "year": "FY2023-24",
+   "facility": null,
+   "doc": "Veridian_HR_Governance_FY2023-24.docx"
+  },
+  {
+   "metric": "total_employees",
+   "norm_value": 2380,
+   "year": "FY2022-23",
+   "facility": null,
+   "doc": "Veridian_HR_Governance_FY2023-24.docx"
+  },
+  {
+   "metric": "female_employees",
+   "norm_value": 931,
+   "year": "FY2023-24",
+   "facility": null,
+   "doc": "Veridian_HR_Governance_FY2023-24.docx"
+  },
+  {
+   "metric": "female_employees",
+   "norm_value": 884,
+   "year": "FY2022-23",
+   "facility": null,
+   "doc": "Veridian_HR_Governance_FY2023-24.docx"
+  },
+  {
+   "metric": "training_hours",
+   "norm_value": 61250,
+   "year": "FY2023-24",
+   "facility": null,
+   "doc": "Veridian_HR_Governance_FY2023-24.docx"
+  },
+  {
+   "metric": "training_hours",
+   "norm_value": 58400,
+   "year": "FY2022-23",
+   "facility": null,
+   "doc": "Veridian_HR_Governance_FY2023-24.docx"
+  },
+  {
+   "metric": "data_breaches",
+   "norm_value": 1,
+   "year": "FY2023-24",
+   "facility": null,
+   "doc": "Veridian_HR_Governance_FY2023-24.docx"
+  },
+  {
+   "metric": "data_breaches",
+   "norm_value": 0,
+   "year": "FY2022-23",
+   "facility": null,
+   "doc": "Veridian_HR_Governance_FY2023-24.docx"
+  },
+  {
+   "metric": "corruption_incidents",
+   "norm_value": 0,
+   "year": "FY2023-24",
+   "facility": null,
+   "doc": "Veridian_HR_Governance_FY2023-24.docx"
+  },
+  {
+   "metric": "corruption_incidents",
+   "norm_value": 0,
+   "year": "FY2022-23",
+   "facility": null,
+   "doc": "Veridian_HR_Governance_FY2023-24.docx"
+  },
+  {
+   "metric": "fatalities",
+   "norm_value": 0,
+   "year": "FY2023-24",
+   "facility": null,
+   "doc": "Veridian_HR_Governance_FY2023-24.docx"
+  },
+  {
+   "metric": "fatalities",
+   "norm_value": 0,
+   "year": "FY2022-23",
+   "facility": null,
+   "doc": "Veridian_HR_Governance_FY2023-24.docx"
+  }
+ ],
+ "Veridian_Pune_Fuel_Record_SCANNED.pdf": [
+  {
+   "metric": "diesel_consumption",
+   "norm_value": 52000,
+   "year": "FY2023-24",
+   "facility": "pune",
+   "doc": "Veridian_Pune_Fuel_Record_SCANNED.pdf"
+  },
+  {
+   "metric": "natural_gas_consumption",
+   "norm_value": 215000,
+   "year": "FY2023-24",
+   "facility": "pune",
+   "doc": "Veridian_Pune_Fuel_Record_SCANNED.pdf"
+  }
+ ],
+ "Veridian_Press_Release_Apr2024.txt": [
+  {
+   "metric": "ltifr",
+   "norm_value": 0.42,
+   "year": "FY2023-24",
+   "facility": null,
+   "doc": "Veridian_Press_Release_Apr2024.txt"
+  },
+  {
+   "metric": "female_employee_pct",
+   "norm_value": 40,
+   "year": "FY2023-24",
+   "facility": null,
+   "doc": "Veridian_Press_Release_Apr2024.txt"
+  },
+  {
+   "metric": "total_energy_consumption",
+   "norm_value": 148320,
+   "year": "FY2023-24",
+   "facility": null,
+   "doc": "Veridian_Press_Release_Apr2024.txt"
+  }
+ ]
+}
